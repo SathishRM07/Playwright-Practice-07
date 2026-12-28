@@ -1,0 +1,15 @@
+Login Successful
+Total Products: 6
+All Product Names:
+Sauce Labs Backpack
+Sauce Labs Bike Light
+Sauce Labs Bolt T-Shirt
+Sauce Labs Fleece Jacket
+Sauce Labs Onesie
+Test.allTheThings() T-Shirt (Red)
+3rd Product: Sauce Labs Bolt T-Shirt
+5th Product: Sauce Labs Backpack
+Cart Assertion Passed
+Order Successfully Completed
+Order confirmation PDF saved
+Logout Successful
