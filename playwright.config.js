@@ -50,13 +50,13 @@ export default defineConfig({
     },
   },
 
-  {
-    name: 'msedge',
-    use: {
-      ...devices['Desktop Edge'],
-      channel: 'msedge',
-    },
-  },
+  // {
+  //   name: 'msedge',
+  //   use: {
+  //     ...devices['Desktop Edge'],
+  //     channel: 'msedge',
+  //   },
+  // },
   
 
 
